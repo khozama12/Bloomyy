@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+
+
+body {
+    background-color: #FFF7F8;
+    color: #59434A;
+    font-family: 'Tajawal', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+
+header {
+    background-color: #F5DDE3;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+h1 {
+    color: #A65370;
+    font-size: 35px;
+    font-weight: 800;
+}
+
+header p {
+    color: #59434A;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: #A65370;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #C77F96;
+}
+
+
+h2 {
+    color: #A65370;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+
+.flower {
+    background-color: #F5DDE3;
+    display: inline-block;
+    width: 230px;
+    padding: 15px;
+    margin: 12px;
+    border-radius: 15px;
+}
+
+.flower img {
+    width: 220px;
+    height: 180px;
+}
+
+h3 {
+    color: #A65370;
+}
+
+.price {
+    color: #A65370;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+button, .shop-button {
+    background-color: #C77F96;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover, .shop-button:hover {
+    background-color: #A65370;
+}
+
+
+.about {
+    background-color: #F5DDE3;
+    padding: 25px;
+    margin: 30px 10px;
+    border-radius: 15px;
+}
+
+
+
+.form-box {
+    background-color: #F5DDE3;
+    width: 350px;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 15px;
+}
+form {
+    text-align: right;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    color: #59434A;
+    font-weight: bold;
+}
+
+input {
+    width: 95%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #C77F96;
+    border-radius: 8px;
+    font-family: 'Tajawal', sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+form button {
+    width: 100%;
+    margin-top: 25px;
+}
+
+
+
+a {
+    color: #A65370;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #C77F96;
+}
+
+
+
+footer {
+    background-color: #F5DDE3;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+
+footer p {
+    font-size: 15px;
+}
